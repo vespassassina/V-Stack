@@ -1,0 +1,17 @@
+{
+  "name": "Editorial",
+  "description": "Reads like a good magazine. Serif headlines, warm paper, ink-red accent. For content and reports.",
+  "mood": ["literate", "warm", "confident"],
+  "fonts": {"sans": "Inter", "display": "Newsreader", "displayStyle": "serif", "mono": "JetBrains Mono"},
+  "type": {"base": 17, "ratio": 1.25, "leading": 1.6, "headingWeight": 500, "tracking": -0.005},
+  "space": {"base": 4},
+  "radius": 2,
+  "border": 1,
+  "shadow": "none",
+  "density": "comfy",
+  "color": {
+    "neutral": {"hue": 75, "chroma": 0.012},
+    "accent": {"hue": 27, "chroma": 0.14},
+    "success": 150, "warning": 70, "danger": 20
+  }
+}

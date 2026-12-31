@@ -1,0 +1,17 @@
+{
+  "name": "Warm",
+  "description": "Friendly without being cute. Rounded, sand neutrals, terracotta accent. For consumer and health apps.",
+  "mood": ["friendly", "soft", "human"],
+  "fonts": {"sans": "Figtree", "display": "Figtree", "mono": "JetBrains Mono"},
+  "type": {"base": 16, "ratio": 1.2, "leading": 1.55, "headingWeight": 600, "tracking": -0.01},
+  "space": {"base": 4},
+  "radius": 10,
+  "border": 1,
+  "shadow": "soft",
+  "density": "comfy",
+  "color": {
+    "neutral": {"hue": 70, "chroma": 0.014},
+    "accent": {"hue": 42, "chroma": 0.13},
+    "success": 145, "warning": 80, "danger": 22
+  }
+}

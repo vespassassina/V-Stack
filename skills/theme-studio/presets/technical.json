@@ -1,0 +1,17 @@
+{
+  "name": "Technical",
+  "description": "Dense and exact. Plex type, neutral greys, square corners, a teal signal. For dashboards and data.",
+  "mood": ["dense", "exact", "engineered"],
+  "fonts": {"sans": "IBM Plex Sans", "display": "IBM Plex Sans", "mono": "IBM Plex Mono"},
+  "type": {"base": 14, "ratio": 1.125, "leading": 1.45, "headingWeight": 600, "tracking": 0},
+  "space": {"base": 4},
+  "radius": 3,
+  "border": 1,
+  "shadow": "crisp",
+  "density": "compact",
+  "color": {
+    "neutral": {"hue": 240, "chroma": 0.005},
+    "accent": {"hue": 195, "chroma": 0.11},
+    "success": 150, "warning": 75, "danger": 25
+  }
+}

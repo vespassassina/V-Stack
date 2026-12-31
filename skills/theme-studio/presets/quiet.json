@@ -1,0 +1,17 @@
+{
+  "name": "Quiet",
+  "description": "Calm, precise, lots of air. Cool greys, one blue. For tools you use all day.",
+  "mood": ["calm", "precise", "airy"],
+  "fonts": {"sans": "Inter", "display": "Inter", "mono": "JetBrains Mono"},
+  "type": {"base": 15, "ratio": 1.2, "leading": 1.55, "headingWeight": 600, "tracking": -0.011},
+  "space": {"base": 4},
+  "radius": 6,
+  "border": 1,
+  "shadow": "soft",
+  "density": "regular",
+  "color": {
+    "neutral": {"hue": 255, "chroma": 0.008},
+    "accent": {"hue": 258, "chroma": 0.15},
+    "success": 152, "warning": 70, "danger": 25
+  }
+}

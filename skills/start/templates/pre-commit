@@ -1,0 +1,13 @@
+#!/bin/sh
+# Fast tests before every commit. Each clone: git config core.hooksPath .githooks
+TEST="" # for example: npm test, pytest -q, swift test
+
+if [ -z "$TEST" ]; then
+  echo "pre-commit: no test command set in .githooks/pre-commit, nothing checked." >&2
+  exit 0
+fi
+log=$(mktemp)
+if sh -c "$TEST" >"$log" 2>&1; then rm -f "$log"; exit 0; fi
+tail -n 40 "$log"; rm -f "$log"
+echo "Tests are red. Commit blocked." >&2
+exit 1

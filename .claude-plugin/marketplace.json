@@ -1,0 +1,14 @@
+{
+  "name": "v-stack",
+  "description": "V-Stack: one small dev loop for Claude Code.",
+  "owner": {
+    "name": "V-Stack"
+  },
+  "plugins": [
+    {
+      "name": "v-stack",
+      "source": "./",
+      "description": "A small dev stack for Claude Code: set up, plan, build test-first, debug, design."
+    }
+  ]
+}

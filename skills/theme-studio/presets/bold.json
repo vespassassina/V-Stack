@@ -1,0 +1,17 @@
+{
+  "name": "Bold",
+  "description": "Loud on purpose. Big grotesk headlines, high contrast, electric blue. For landing pages and launches.",
+  "mood": ["loud", "modern", "direct"],
+  "fonts": {"sans": "Inter", "display": "Space Grotesk", "mono": "JetBrains Mono"},
+  "type": {"base": 16, "ratio": 1.333, "leading": 1.5, "headingWeight": 700, "tracking": -0.02},
+  "space": {"base": 4},
+  "radius": 12,
+  "border": 1,
+  "shadow": "crisp",
+  "density": "regular",
+  "color": {
+    "neutral": {"hue": 265, "chroma": 0.012},
+    "accent": {"hue": 264, "chroma": 0.22},
+    "success": 150, "warning": 75, "danger": 25
+  }
+}
